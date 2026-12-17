@@ -11,28 +11,32 @@ I believe in mastering fundamentals, learning continuously, and solving problems
 ### 🚀 Areas of Interest
 
 - **Systems Engineering:** Operating Systems, Computer Networks, Distributed Systems, Concurrency, and System Design.
-- **Backend Engineering:** Go, Python, API Design, Databases, and Scalable Architectures.
+- **Backend Engineering:** Go, Python, Rust, API Design, Databases, and Scalable Architectures.
 - **AI & ML:** Machine Learning, Deep Learning, LLMs, RAG, and AI Engineering.
 - **Cloud & DevOps:** AWS, Cloud-Native Architecture, Docker, Kubernetes, and CI/CD.
 - **Computer Science:** Data Structures & Algorithms, DBMS, Computer Architecture, and Software Engineering.
 
 ### 🛠️ Technologies & Tools
 
-**Programming Languages**
+**Languages & Backend**
 
-Go · Python · Rust · JavaScript · TypeScript
+Python · JavaScript · TypeScript · Go · Rust · Elixir · Lean 4 · SQL · Bash · FastAPI · Django · Node.js · Gin · Axum · REST APIs · GraphQL · RabbitMQ · Kafka · ZooKeeper
 
-**Backend & Databases**
+**Cloud, DevOps & Infrastructure**
 
-FastAPI · PostgreSQL · SQLAlchemy · REST APIs
+AWS · Azure · GCP · OCI · Docker · Kubernetes · Helm · Istio · Terraform · Linux · Git · GitHub · GitLab · BitBucket · GitHub Actions · Jenkins · Argo CD · CircleCI 
 
-**AI / ML**
+**Databases & Search**
 
-NumPy · Pandas · LLMs · RAG
+MySQL · MariaDB · PostgreSQL · Redis · Elasticsearch · ClickHouse · InfluxDB · MongoDB · Milvus · Qdrant · Pinecone
 
-**Cloud & Infrastructure**
+**AI, Agents & Retrieval**
 
-AWS · Docker · Kubernetes · Linux · Git
+LangGraph · MCP · RAG · Hybrid Search (BM25 + Dense) · Reciprocal Rank Fusion (RRF) · Cross-Encoder Reranking · Text-to-SQL · LiteLLM · PyTorch · CUDA
+
+**Security, Evaluations & Observability**
+
+OAuth 2.0 · OIDC · RBAC · OWASP Top 10 · Microsoft Presidio · NVIDIA NeMo Guardrails · RAGAS · DeepEval · LangSmith · Langfuse · Prometheus · Grafana · OpenTelemetry
 
 ### 🎯 My Engineering Goals
 
