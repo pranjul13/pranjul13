@@ -54,7 +54,7 @@ I'm also interested in finance, investing, and exploring how technology can solv
 
 ### 🤝 Let's Connect
 
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/pranjul13)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/pranjul13)
 - 🐙 GitHub: [@pranjul13](https://github.com/pranjul13)
 
 ---
